@@ -1,7 +1,10 @@
-# PROTOTYPE - NOT FOR PRODUCTION
+# Slice Street v1.8
 # Where every file in assets/ and vendor/ comes from.
-- path: assets/audio/*.mp3
-  source: CC0 recordings, cut and levelled by audio-src/make-audio.sh (per-file table in assets/audio/CREDITS.md)
+- path: assets/audio/ (all .mp3 files except the eight listed in the next entry)
+  source: CC0 recordings, cut and levelled by a trimming and levelling script (not shipped); per-file table in assets/audio/CREDITS.md
+  license: CC0-1.0
+- path: assets/audio/music-harbor.mp3, music-alpine.mp3, music-sakura.mp3, combo.mp3, perfect.mp3, angry.mp3, warn.mp3, friend.mp3
+  source: synthesised for this game by tools/music.py, tools/music_sakura.py and tools/stingers.py (no recordings used)
   license: CC0-1.0
 - path: assets/audio/CREDITS.md
   source: written for this game
@@ -12,3 +15,6 @@
 - path: vendor/fonts/*
   source: Fredoka, https://github.com/google/fonts/tree/main/ofl/fredoka
   license: OFL-1.1
+- path: assets/icon-*.png
+  source: drawn for this game (tools: Python + Pillow)
+  license: CC0-1.0

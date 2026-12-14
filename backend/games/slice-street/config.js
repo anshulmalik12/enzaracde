@@ -1,6 +1,4 @@
-// PROTOTYPE - NOT FOR PRODUCTION
-// Question: is carrying ingredients, baking and serving while the pizzeria grows fun enough to keep unlocking?
-// Date: 2026-11-26
+// Slice Street v1.9
 // Every tuning value. After changing any of these, run: node tools/bot.mjs  (plays all three shops
 // and prints how long each takes).
 (function (root) {

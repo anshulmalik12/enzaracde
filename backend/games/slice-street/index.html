@@ -1,26 +1,42 @@
 <!doctype html>
-<!-- PROTOTYPE - NOT FOR PRODUCTION -->
-<!-- Question: is carrying ingredients, baking and serving while the pizzeria grows fun enough to keep unlocking? -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <title>Slice Street</title>
-<link rel="icon" href="data:,">
+<meta name="description" content="Grow it, bake it, serve it: build a pizzeria from one oven to a rooftop empire.">
+<meta name="theme-color" content="#2a1408">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="Slice Street">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
 <style>
-  html, body { margin: 0; height: 100%; background: #2a1408; overflow: hidden; touch-action: none; user-select: none; -webkit-user-select: none; }
+  html, body { margin: 0; height: 100%; background: #2a1408; overflow: hidden; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; overscroll-behavior: none; }
   #stage { position: relative; margin: 0 auto; }
   #stage canvas { position: absolute; left: 0; top: 0; display: block; }
+  #boot { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; color: #ffd43b; font: 600 28px "Trebuchet MS", Arial, sans-serif; letter-spacing: 1px; }
   @font-face { font-family: "Fredoka"; src: url("vendor/fonts/Fredoka-SemiBold.ttf") format("truetype"); font-weight: 600; font-display: block; }
 </style>
 </head>
 <body>
+<div id="boot">Heating the oven…</div>
 <div id="stage"><canvas id="world"></canvas><canvas id="game"></canvas></div>
+<noscript><p style="color:#fff;text-align:center">Slice Street needs JavaScript.</p></noscript>
 <script src="vendor/three.js"></script>
 <script src="config.js"></script>
 <script src="sim.js"></script>
 <script src="models.js"></script>
+<script src="platform.js"></script>
+<script src="meta.js"></script>
 <script src="game.js"></script>
+<script src="art.js"></script>
 <script src="ui.js"></script>
+<script>
+  // installable and playable offline when served over https (not from a file or inside a portal frame)
+  if ('serviceWorker' in navigator && location.protocol === 'https:' && window.parent === window) navigator.serviceWorker.register('sw.js').catch(() => {});
+</script>
 </body>
 </html>

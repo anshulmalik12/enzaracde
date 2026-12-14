@@ -17,7 +17,7 @@
     ],
     "orientation": "landscape",
     "status": "published",
-    "featured": true,
+    "featured": false,
     "prerollAds": true,
     "midrollAds": true,
     "seoTitle": "",
@@ -66,7 +66,7 @@
       "arcade"
     ],
     "orientation": "landscape",
-    "status": "published",
+    "status": "draft",
     "featured": false,
     "prerollAds": true,
     "midrollAds": true,
@@ -139,7 +139,7 @@
       "upgrades"
     ],
     "orientation": "landscape",
-    "status": "published",
+    "status": "draft",
     "featured": false,
     "prerollAds": true,
     "midrollAds": true,
@@ -175,7 +175,7 @@
       "3d"
     ],
     "orientation": "portrait",
-    "status": "published",
+    "status": "draft",
     "featured": false,
     "prerollAds": true,
     "midrollAds": true,
@@ -210,7 +210,7 @@
       "arcade"
     ],
     "orientation": "landscape",
-    "status": "published",
+    "status": "draft",
     "featured": false,
     "prerollAds": true,
     "midrollAds": true,
@@ -249,7 +249,7 @@
       "daily challenge"
     ],
     "orientation": "landscape",
-    "status": "published",
+    "status": "draft",
     "featured": false,
     "prerollAds": true,
     "midrollAds": true,
@@ -293,7 +293,7 @@
     "seoTitle": "",
     "seoDescription": "",
     "engine": "html5",
-    "updatedAt": "2026-11-26T15:16:26.794Z"
+    "updatedAt": "2026-12-14T15:33:03.507Z"
   },
   {
     "id": "6723537e-9ead-4feb-b0c4-7ee28300e813",
@@ -322,7 +322,7 @@
       "idle"
     ],
     "orientation": "landscape",
-    "status": "published",
+    "status": "draft",
     "featured": false,
     "prerollAds": true,
     "midrollAds": true,
@@ -358,7 +358,7 @@
       "3d"
     ],
     "orientation": "portrait",
-    "status": "published",
+    "status": "draft",
     "featured": false,
     "prerollAds": true,
     "midrollAds": true,
@@ -395,7 +395,7 @@
       "strategy"
     ],
     "orientation": "portrait",
-    "status": "published",
+    "status": "draft",
     "featured": false,
     "prerollAds": true,
     "midrollAds": true,
@@ -431,7 +431,7 @@
       "physics"
     ],
     "orientation": "landscape",
-    "status": "published",
+    "status": "draft",
     "featured": false,
     "prerollAds": true,
     "midrollAds": true,
@@ -466,7 +466,7 @@
       "casual"
     ],
     "orientation": "landscape",
-    "status": "published",
+    "status": "draft",
     "featured": false,
     "prerollAds": true,
     "midrollAds": true,
@@ -474,5 +474,40 @@
     "seoDescription": "",
     "engine": "html5",
     "updatedAt": "2026-11-27T11:19:48.068Z"
+  },
+  {
+    "id": "255577ac-4de5-4e3d-a7b1-4071c9941b14",
+    "slug": "fight-nights",
+    "cover": "/uploads/fight-nights/cover-1797262383221-4508c9.jpg",
+    "screenshots": [
+      "/uploads/fight-nights/shot-1797262383224-9bd97d.jpg",
+      "/uploads/fight-nights/shot-1797262383227-ddf2cd.jpg",
+      "/uploads/fight-nights/shot-1797262383229-db2ea7.jpg",
+      "/uploads/fight-nights/shot-1797262383231-74fd4f.jpg"
+    ],
+    "builds": [],
+    "createdAt": "2026-12-14T15:33:03.220Z",
+    "title": "Fight Nights",
+    "genre": "Sports",
+    "shortDescription": "A 3D MMA fighting game. Punch, kick, take down and suplex your way from unranked debut to champion in a 30-fight career.",
+    "description": "Step into the cage in a 3D MMA fighting game. Strike with punches, kicks, knees and elbows, take your opponent down with throws, slams and suplexes, and finish him with the SPEAR. A short coached debut teaches every move, then your career opens up: climb from unranked to champion over 30 fights, earn coins and train your fighter between fights.\n\nTake on the Gauntlet (seven fights in a row, your health carries over), the 8-man Tournament and a new Daily Challenge every day. Unlock 8 fighters with their own styles, chase win streaks and the featured fighter of the day, and enjoy KO replays and the referee's 10-count.",
+    "controls": "W A S D: move\nJ: punch  K: kick  L: knee / elbow\nSpace: block\nT: takedown  X: suplex  C: clinch\nQ: ultimate (SPEAR)\nShift + J: body shot  Shift + K: sweep\nEsc: pause\nTouch controls on phones",
+    "tags": [
+      "3d",
+      "fighting",
+      "mma",
+      "sports",
+      "career"
+    ],
+    "orientation": "landscape",
+    "status": "published",
+    "featured": true,
+    "prerollAds": true,
+    "midrollAds": true,
+    "seoTitle": "Fight Nights: 3D MMA Fighting Game",
+    "seoDescription": "Play Fight Nights free in your browser: a 3D MMA fighting game with takedowns, suplexes, KOs and a 30-fight career from debut to champion.",
+    "engine": "html5",
+    "updatedAt": "2026-12-14T15:33:03.220Z",
+    "video": "/uploads/fight-nights/video-1797262383232-c2666b.mp4"
   }
 ]

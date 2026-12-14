@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Fight Nights</title>
+    <script>window.__FN_NO_ONLINE = true; // web build: no portal SDK, no online arena</script>
+    <script type="module" crossorigin src="./assets/index-I5WlH6Vs.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CXLtvC-6.css">
+  </head>
+  <body>
+    <div id="load">
+      <div class="poster" id="poster"></div>
+      <div class="lg wordmark">FIGHT <span>NIGHTS</span></div>
+      <div class="lbar"><i id="lfill"></i></div>
+      <div class="ltxt"><span id="llabel">LOADING</span><b id="lpct">0%</b></div>
+      <div class="ltip" id="ltip"></div>
+    </div>
+    <div id="tut">
+      <!-- 1.7: the coach card (Octagon Hype style): the promoter, step n / N, the move, why, the key -->
+      <div class="tp coach">
+        <div class="ch"><span class="tt" id="tt">DEBUT</span><span class="pips" id="tpips"></span></div>
+        <div class="cb"><b id="tname"></b><p id="tline"></p><div class="press" id="tpress"></div></div>
+      </div>
+      <div class="tb">
+        <button id="tskip" tabindex="-1">SKIP COACHING</button
+        ><button id="tquit" tabindex="-1" disabled>
+          <span>OTHER FIGHTERS LOADING 0%</span><i id="tfill"></i>
+        </button>
+      </div>
+    </div>
+    <div id="mini">
+      <span id="mlabel">LOADING FIGHTER</span>
+      <div class="lbar"><i id="mfill"></i></div>
+    </div>
+    <div id="hud">
+      <div class="bug">
+        <img class="hpor l" alt="" />
+        <div class="plate l">
+          <div class="nm"><span class="name l">BRENNAN</span><span class="kd l" id="kdL"></span><span class="ultag" id="utL"></span></div>
+          <div class="bar l"><div class="lag" id="lagL"></div><div class="fill" id="hpL"></div></div>
+          <div class="meters"><div class="stam l"><div id="stL"></div></div><div class="ult l"><div id="ulL"></div></div></div>
+        </div>
+        <div class="mid"><div id="clock">2:00</div><div id="round">ROUND 1 OF 3</div></div>
+        <div class="plate r">
+          <div class="nm"><span class="name r">OKAFOR</span><span class="kd r" id="kdR"></span><span class="ultag" id="utR"></span></div>
+          <div class="bar r"><div class="lag" id="lagR"></div><div class="fill" id="hpR"></div></div>
+          <div class="meters"><div class="stam r"><div id="stR"></div></div><div class="ult r"><div id="ulR"></div></div></div>
+        </div>
+        <img class="hpor r" alt="" />
+      </div>
+      <div id="flash" style="position: fixed; inset: 0; background: #fff; opacity: 0; pointer-events: none"></div>
+    <!-- 1.4: red edge flash when the player takes a hit (main.js hurtFlash) -->
+    <div id="hurt" style="position: fixed; inset: 0; opacity: 0; pointer-events: none; background: radial-gradient(ellipse at center, transparent 55%, rgba(150, 0, 0, 0.55) 100%)"></div>
+      <div id="banner"></div>
+      <div id="count"><span>COUNT</span><b></b><div class="bar"><i></i></div><em></em></div>
+      <div id="sub"></div>
+      <div id="hint"></div>
+      <!-- 1.7: the key pad (every solo fight; the help bar stays for VS): big buttons with their keys,
+           each lights red while its key is held; the tutorial's step and a full ultimate pulse -->
+      <div id="pad">
+        <div class="mv"><small>MOVE</small><div class="kc"><i data-k="KeyW">W</i></div><div class="kc"><i data-k="KeyA">A</i><i data-k="KeyS">S</i><i data-k="KeyD">D</i></div></div>
+        <div class="acts" id="tacts"></div>
+        <div class="extra" id="padx"></div>
+      </div>
+      <div id="help">
+        <div id="help-strike">
+          <span class="lab">MOVE</span><b>W</b> in · <b>S</b> out · <b>A</b>/<b>D</b> circle &nbsp;&nbsp;
+          <span class="lab">STRIKE</span><b>J</b> jab · <b>K</b> cross · <b>L</b> hook · <b>I</b> uppercut ·
+          <b>Shift+J/L</b> body · <b>H</b> teep · <b>N</b> low · <b>M</b> body kick · <b>,</b> head kick ·
+          <b>U</b> knee · <b>O</b>/<b>P</b> elbows &nbsp;&nbsp; <b>Space</b> block · <b>Q</b> ULTIMATE · <b>Esc</b> pause / restart
+        </div>
+        <div>
+          <span class="lab">GRAPPLE</span><span class="g" id="g-td"><b>T</b> takedown</span
+          ><span class="g" id="g-sx"><b>X</b> suplex</span
+          ><span class="g" id="g-cl"><b>C</b> clinch</span
+          ><span class="g" id="g-ch"
+            ><b>U</b> knee · <b>O/P</b> elbows · <b>T</b> slam · <b>C</b> release</span
+          ><span class="g" id="g-gp" style="display: none"><b>G</b> mash: ground &amp; pound</span
+          ><span class="g esc" id="g-esc"><b>MASH ANY KEY</b> to escape</span>
+        </div>
+      </div>
+    </div>
+
+      <!-- 1.4: fight intro name cards (main.js FIGHT_INTRO) -->
+    <div id="intro"></div>
+    <!-- 1.4: KO instant replay (main.js KO_SHOW): letterbox bars and a REPLAY tag -->
+    <div id="replay"><div class="rp-bar rp-top"></div><div class="rp-bar rp-bottom"></div><div class="rp-tag"><i></i>REPLAY</div><div class="rp-skip">press any key or tap to skip</div></div>
+  </body>
+</html>
